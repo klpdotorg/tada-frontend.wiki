@@ -1,3 +1,7 @@
+/login  - for user login
+
+/logout 
+
 /user/profile — for profile related actions  
 
 /district  
