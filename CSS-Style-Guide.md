@@ -52,14 +52,15 @@ Here's an example of a header:
 
 Standard headers should be of this format:
 
-This defines the information band:
-    <div className="alert alert-info">
-      <i className="fa fa-info-circle fa-lg" aria-hidden="true"></i> 
-      You cannot delete this boundary until its children are deleted
-    </div>
-          
-This defines the heading
-    <div className="row">
+```
+   This defines the information band:
+   <div className="alert alert-info">
+     <i className="fa fa-info-circle fa-lg" aria-hidden="true">< i>
+     You cannot delete this boundary until its children are deleted
+   </div>
+         
+   This defines the heading:
+   <div className="row">
       <div className="col-md-8">
         <h4 className="text-primary">Modify Details</h4>
       </div>
@@ -68,11 +69,24 @@ This defines the heading
       </div>
     </div>
 
-These below are the spacers and the horizontal line
+   These below are the spacers and the horizontal line:
     <div className="base-spacing-mid border-base"/>
-    <div className="base-spacing-sm"/>
+    <div className="base-spaing-sm"/>
 
-Form can be defined further below
-    <Formsy.Form...
+   Form can be defined further below
+   <Formsy.Form...
+
+```
+
+Where users have insufficient permissions this format of alert is used:
+![Insufficient Privileges](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/insufficient.png)
+
+```
+    <div className="alert alert-danger">
+      <i className="fa fa-lock fa-lg" aria-hidden="true"></i> 
+      Insufficient Privileges. Only administrators can modify boundary details.
+    </div>
+```
+
 
 # ICONS
