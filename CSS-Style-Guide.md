@@ -1,3 +1,9 @@
+All custom CSS has been written into this location: https://github.com/klpdotorg/tada-frontend/blob/develop/assets/css/custom.css
+
+However, as far as possible, the application uses native Bootstrap / React-Bootstrap css definitions
+
+# COLOURS
+***
 In keeping the colour palette close and similar to www.klp.org.in, this is a choice of native React colours Ref: https://facebook.github.io/react-native/docs/colors.html
 You could refer to the colour by name for e.g: 
     .brand-orange {
@@ -35,3 +41,16 @@ You could refer to the colour by name for e.g:
 > lightgrey (#d3d3d3),
 > white (#ffffff)
 
+# TYPOGRAPHY
+***
+The application uses the Google font - Lato (https://github.com/klpdotorg/tada-frontend/tree/develop/assets/fonts/lato)
+    body {
+      font-family: Lato !important;
+      padding-top: 50px;
+    }
+### Headings
+Here's an example of a heading:
+
+
+
+# ICONS
