@@ -3,7 +3,6 @@ All custom CSS has been written into this location: https://github.com/klpdotorg
 However, as far as possible, the application uses native Bootstrap / React-Bootstrap css definitions
 
 # COLOURS
-***
 In keeping the colour palette close and similar to www.klp.org.in, this is a choice of native React colours Ref: https://facebook.github.io/react-native/docs/colors.html
 You could refer to the colour by name for e.g: 
     .brand-orange {
@@ -42,15 +41,38 @@ You could refer to the colour by name for e.g:
 > white (#ffffff)
 
 # TYPOGRAPHY
-***
 The application uses the Google font - Lato (https://github.com/klpdotorg/tada-frontend/tree/develop/assets/fonts/lato)
     body {
       font-family: Lato !important;
       padding-top: 50px;
     }
 ### Headings
-Here's an example of a heading:
+Here's an example of a header:
+![Headings](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/headings.png)
 
+Standard headers should be of this format:
 
+This defines the information band:
+    <div className="alert alert-info">
+      <i className="fa fa-info-circle fa-lg" aria-hidden="true"></i> 
+      You cannot delete this boundary until its children are deleted
+    </div>
+          
+This defines the heading
+    <div className="row">
+      <div className="col-md-8">
+        <h4 className="text-primary">Modify Details</h4>
+      </div>
+      <div className="col-md-4">
+        <button className="btn btn-orange pull-right" title='Add Block' onClick={this.toggleBlockModal}>Add Block</button>
+      </div>
+    </div>
+
+These below are the spacers and the horizontal line
+    <div className="base-spacing-mid border-base"/>
+    <div className="base-spacing-sm"/>
+
+Form can be defined further below
+    <Formsy.Form...
 
 # ICONS
