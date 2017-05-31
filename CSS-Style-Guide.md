@@ -164,7 +164,6 @@ Buttons that need tooltips will have to define the data-toggle="tooltip" title="
 
     <button onClick={() => { props.openModifyStudent({...props}) }} className="btn btn-primary padded-btn" data-toggle="tooltip" title="Delete"><i className="fa fa-pencil-square-o"></i></button>
     <button onClick={() => { props.deleteStudent({...props}) }} className="btn btn-primary" data-toggle="tooltip" title="Edit"><i className="fa fa-trash-o"></i></button>
-      </
             
 
 # TABLES AND GRIDS
