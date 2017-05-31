@@ -133,10 +133,10 @@ Custom defined buttons are:
 > .btn-orange and .btn-green
 
 In all pages related to the primary school tab - the "Create/Add/View Buttons" are Orange.
-![Primary School](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/orange.png)
+![Primary School](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/Orange.png)
 
 In all pages related to the preschool tab - the "Create/Add/View Buttons" are Green.
-![Preschool](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/green.png)
+![Preschool](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/Green.png)
 
 All forms/ Action buttons in tables on modals or on the main content area have blue buttons of the class: btn-primary
 ![Forms](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/Blue-Primary.png)
@@ -158,6 +158,13 @@ Buttons that need a spacers only on the left in a form use the class .padded-btn
 
     <button type="submit" disabled={!this.state.canSubmit} className="btn btn-primary" onClick={this.onClickSaveBlock}>Save</button>
     <button type="submit" className="btn btn-primary padded-btn" disabled={hasClusters} onClick={() => {this.showConfirmation()}}>Delete</button>
+
+
+Buttons that need tooltips will have to define the data-toggle="tooltip" title="Example Edit" on the button element:
+
+    <button onClick={() => { props.openModifyStudent({...props}) }} className="btn btn-primary padded-btn" data-toggle="tooltip" title="Delete"><i className="fa fa-pencil-square-o"></i></button>
+    <button onClick={() => { props.deleteStudent({...props}) }} className="btn btn-primary" data-toggle="tooltip" title="Edit"><i className="fa fa-trash-o"></i></button>
+      </
             
 
 # TABLES AND GRIDS
