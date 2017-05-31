@@ -193,6 +193,7 @@ https://v4-alpha.getbootstrap.com/components/forms/
 Dialogs use the React-Modal, Formsy-React Libraries and bootstrap style definitions that are packaged into them.
 
 A custom class called **.form-group** has been added for padding form elements that render in the main content area.
+
     .form-group {
       margin: 5px 10px;
     }
