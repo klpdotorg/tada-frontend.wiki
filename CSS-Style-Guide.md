@@ -84,13 +84,18 @@ Standard headers should be of this format:
 
 ```
 
-Where users have insufficient permissions this format of alert is used:
+Where users have insufficient or Limited permissions this format of alert is used:
 ![Insufficient Privileges](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/insufficient.png)
 
 ```
     <div className="alert alert-danger">
       <i className="fa fa-lock fa-lg" aria-hidden="true"></i> 
       Insufficient Privileges. Only administrators can modify boundary details.
+    </div>
+
+    <div className="alert alert-warning">
+      <i className="fa fa-exclamation-triangle fa-lg" aria-hidden="true"></i> 
+      Limited permissions. You can add institutions but not modify the boundary.
     </div>
 ```
 
@@ -106,8 +111,54 @@ Preferable size of the font is fa-lg which increases font size by 33%. This need
 http://fontawesome.io/examples/
 
 # NAVIGATION
+The application has 4 main nav bars.
+
+This is the top and is the default bootstrap nav bar - for Login and User Profile wrapped in #header:
+![Top Nav Bar](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/navbar1.png)
+
+This is the secondary nav bar to switch contexts by tabbed switching wrapped in #navbar:
+![Tabbed Nav Bar](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/navbar2.png)
+
+This is the third nav bar with management controls and user controls outside the main wrapper with no id:
+![Management Controls](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/navbar3.png)
+
+This is the side nav bar which has the navigation tree wrapped in sidebar-wrapper with the tree-toggler: 
+![Side Bar](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/navbar4.png)
 
 # BUTTONS
+The buttons of bootstrap that are being used in the application are:
+> .btn-primary and .btn-info
+
+Custom defined buttons are:
+> .btn-orange and .btn-green
+
+In all pages related to the primary school tab - the "Create/Add/View Buttons" are Orange.
+![Primary School](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/orange.png)
+
+In all pages related to the preschool tab - the "Create/Add/View Buttons" are Green.
+![Preschool](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/green.png)
+
+All forms/ Action buttons in tables on modals or on the main content area have blue buttons of the class: btn-primary
+![Forms](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/Blue-Primary.png)
+
+All forms/ Action buttons in Superuser/Administrator forms have light blue buttons of the class: btn-info
+![Management Controls](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/Blue-Info.png)
+
+More on Bootstrap buttons here:
+https://www.w3schools.com/bootstrap/bootstrap_buttons.asp
+
+Buttons that need a spacers all around can use the class .all-padded-btn
+
+    <button type="button" className="btn btn-primary navbar-btn all-padded-btn pull-left" onClick={this.goHome.bind(this)}  >
+        <span className="glyphicon glyphicon-home" />
+    </button>
+
+
+Buttons that need a spacers only on the left in a form use the class .padded-btn
+
+    <button type="submit" disabled={!this.state.canSubmit} className="btn btn-primary" onClick={this.onClickSaveBlock}>Save</button>
+    <button type="submit" className="btn btn-primary padded-btn" disabled={hasClusters} onClick={() => {this.showConfirmation()}}>Delete</button>
+            
 
 # TABLES AND GRIDS
 
