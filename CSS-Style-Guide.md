@@ -126,6 +126,9 @@ This is the side nav bar which has the navigation tree wrapped in sidebar-wrappe
 
 ![Side Bar](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/navbar4.png)
 
+Additionally there's the breadcrumb navigation on top of most elements:
+![Breadcrumbs](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/navbar5.png)
+
 # BUTTONS
 The buttons of bootstrap that are being used in the application are:
 > .btn-primary and .btn-info
