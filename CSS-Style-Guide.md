@@ -123,6 +123,7 @@ This is the third nav bar with management controls and user controls outside the
 ![Management Controls](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/navbar3.png)
 
 This is the side nav bar which has the navigation tree wrapped in sidebar-wrapper with the tree-toggler: 
+
 ![Side Bar](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/navbar4.png)
 
 # BUTTONS
@@ -168,4 +169,30 @@ Buttons that need tooltips will have to define the data-toggle="tooltip" title="
 
 # TABLES AND GRIDS
 
+The desktop application uses the default bootstrap grid features with no special customization and especially the col-md-* definitions across pages for HTML Layout. More about the bootstrap grid here:
+https://getbootstrap.com/examples/grid/
+
+Tables are being used where there are lists and bulk update/delete activities on entities. Classes used for rendering tables are also mostly default bootstrap definitions. More about the bootstrap tables here:
+https://v4-alpha.getbootstrap.com/content/tables/
+
+We are using .table-responsive, .table-striped, .table-condensed - predominantly around the application.
+
+### Fixed width customization
+A **.table-fixedwidth** definition is found in the custom css, that is used to render a minimum column size can be seen on the View Student List Page
+![Students](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/Students.png)
+
+### Fixed header customization
+A **.table-fixheader** definition is found in the custom css, that is used to render the fixed header but scroll-able body as seen on the Permissions Page
+![Permissions](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/Permissions.png)
+
 # FORM & DIALOG
+
+Forms in the application use the Bootstrap Form definitions:
+https://v4-alpha.getbootstrap.com/components/forms/
+
+Dialogs use the React-Modal, Formsy-React Libraries and bootstrap style definitions that are packaged into them.
+
+A custom class called **.form-group** has been added for padding form elements that render in the main content area.
+    .form-group {
+      margin: 5px 10px;
+    }
