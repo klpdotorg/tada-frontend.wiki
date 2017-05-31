@@ -5,10 +5,12 @@ However, as far as possible, the application uses native Bootstrap / React-Boots
 # COLOURS
 In keeping the colour palette close and similar to www.klp.org.in, this is a choice of native React colours Ref: https://facebook.github.io/react-native/docs/colors.html
 You could refer to the colour by name for e.g: 
+
     .brand-orange {
       background-color: orange;
       color: white
     }
+
 ### Reds, Oranges and Pinks 
 > coral (#ff7f50),
 > orange (#ffa500),
@@ -42,10 +44,14 @@ You could refer to the colour by name for e.g:
 
 # TYPOGRAPHY
 The application uses the Google font - Lato (https://github.com/klpdotorg/tada-frontend/tree/develop/assets/fonts/lato)
+
     body {
       font-family: Lato !important;
       padding-top: 50px;
     }
+
+There are a few variations of the font-face as classes: italic, bold, uppercase, font-light
+
 ### Headings
 Here's an example of a header:
 ![Headings](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/headings.png)
@@ -88,5 +94,21 @@ Where users have insufficient permissions this format of alert is used:
     </div>
 ```
 
-
 # ICONS
+
+Both bootstrap glyphicons and font-awesome (http://fontawesome.io/) icons have been included in the project.
+The preference though is for font awesome icons. Here's a typical icon definition:
+
+    <i className="fa fa-lock fa-lg" aria-hidden="true"></i>
+    <span className="fa fa-lock fa-lg" aria-hidden="true"></span>
+
+Preferable size of the font is fa-lg which increases font size by 33%. This needs to be included as a class.
+http://fontawesome.io/examples/
+
+# NAVIGATION
+
+# BUTTONS
+
+# TABLES AND GRIDS
+
+# FORM & DIALOG
