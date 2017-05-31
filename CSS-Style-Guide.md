@@ -110,6 +110,16 @@ The preference though is for font awesome icons. Here's a typical icon definitio
 Preferable size of the font is fa-lg which increases font size by 33%. This needs to be included as a class.
 http://fontawesome.io/examples/
 
+Here's the standard Loading spinner definition for across the application:
+
+    <div>
+      <i className="fa fa-cog fa-spin fa-lg fa-fw" />
+      <span className="text-muted">Loading...</span>
+    </div>
+
+![Loading](https://github.com/klpdotorg/tada_ui/blob/master/styleguide/loading.png)
+
+
 # NAVIGATION
 The application has 4 main nav bars.
 
